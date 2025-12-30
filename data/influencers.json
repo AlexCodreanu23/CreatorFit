@@ -1,0 +1,34 @@
+[
+  {
+    "username": "fit_ion",
+    "posts": [
+      "Workout intens la sala si nutritie corecta",
+      "Shake proteic dupa antrenament",
+      "Stil de viata activ si fitness"
+    ]
+  },
+  {
+    "username": "urban_mike",
+    "posts": [
+      "Streetwear si outfit of the day",
+      "Cafea buna si lifestyle urban",
+      "Plimbari prin oras si fotografii"
+    ]
+  },
+  {
+    "username": "healthy_ana",
+    "posts": [
+      "Alimentatie sanatoasa si yoga",
+      "Mindfulness si echilibru",
+      "Smoothie-uri naturale dimineata"
+    ]
+  },
+  {
+    "username": "gym_beast",
+    "posts": [
+      "Heavy lifting si powerlifting",
+      "Antrenamente intense zilnic",
+      "Progres constant la sala"
+    ]
+  }
+]
